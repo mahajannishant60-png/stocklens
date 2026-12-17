@@ -108,3 +108,7 @@ The demo data is a synthetic random walk, not a real stock.
 - Transaction costs in the backtest
 - Saving each analysis to a database to track a stock over time
 - ML-based anomaly detection on price and volume
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
